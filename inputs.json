@@ -1,0 +1,15 @@
+{
+  "mcbridge-core-0.2.0.jar": ["https://github.com/harzer228/mcbridge-forge/releases/download/v0.2.0/mcbridge-core-0.2.0.jar", "adeb443198e89b6f5a10b62b205f406251095dcfa0d9f607052b5218f037166e"],
+  "asm-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar", "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"],
+  "asm-analysis-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar", "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"],
+  "asm-commons-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar", "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"],
+  "asm-tree-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar", "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"],
+  "asm-util-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar", "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"],
+  "fabric-loader-0.16.14.jar": ["https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.16.14/fabric-loader-0.16.14.jar", "9ed7b7f4197153ad97d71b4b9cd9148989e8f0c600934b035ce45f3ef003efc0"],
+  "gson-2.11.0.jar": ["https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar", "57928d6e5a6edeb2abd3770a8f95ba44dce45f3b23b7a9dc2b309c581552a78b"],
+  "mapping-io-0.8.0.jar": ["https://maven.fabricmc.net/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.jar", "cf137c7f9049a8d4c0ada8e765180462bf1cda42172300821229ac2d46b6548c"],
+  "tiny-remapper-0.15.0.jar": ["https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.15.0/tiny-remapper-0.15.0.jar", "a70b6c0bf045286ab33855d2ca0c284877e09b2e6eb3655db487abac73fae6f6"],
+  "intermediary.jar": ["https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1-v2.jar", "e8bd6a4c39e235ee2dc73063558610775c72a2572fa0c6b32915b149074012a6"],
+  "client.txt": ["https://piston-data.mojang.com/v1/objects/2244b6f072256667bcd9a73df124d6c58de77992/client.txt", "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec"],
+  "server.txt": ["https://piston-data.mojang.com/v1/objects/03f8985492bda0afc0898465341eb0acef35f570/server.txt", "9d0b04bead421c8229aff14b534432bbc927bea642e7c8593d1276b8df8ba53f"]
+}

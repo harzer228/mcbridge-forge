@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[52,53)"
+license="All Rights Reserved"
+[[mods]]
+modId="mcbridge_runtime"
+version="0.2.0"
+displayName="Minecraft Loader Bridge"
