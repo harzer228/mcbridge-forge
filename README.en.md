@@ -2,7 +2,16 @@
 
 [Русский](README.md)
 
-The bridge runs the original Fabric add-ons Garden and Herd on **Minecraft 1.21.1, Forge 52.1.20, and Java 21**. The tested setup uses the native Forge port of Borya (`mcfriend` 1.0.0) and Garden and Herd `1.0.1+1.21.1`.
+The bridge runs Fabric add-ons for Borya on **Minecraft 1.21.1, Forge 52.1.20, and Java 21**. It requires the native Forge port of Borya (`mcfriend` 1.0.0).
+
+## Supported add-ons
+
+| Add-on | Tested version | Original Fabric JAR |
+|---|---|---|
+| Garden | `1.0.1+1.21.1` | `garden_addon-1.0.1+1.21.1.jar` |
+| Herd | `1.0.1+1.21.1` | `herd_addon-1.0.1+1.21.1.jar` |
+
+Garden and Herd were tested individually and together in single-player and on a dedicated server.
 
 This repository contains the source code for the Forge integration and the build tools. The conversion core is available as a separate [compiled JAR](https://github.com/harzer228/mcbridge-forge/releases/tag/v0.2.0). The build compiles the published Java sources, verifies the core's SHA-256, and assembles the installable mod JAR on your computer.
 
@@ -24,7 +33,9 @@ Put the **built** `mcbridge-forge-0.2.0.jar` in `mods` alongside the Forge versi
 
 ## Compatibility and roadmap
 
-This is an early release, so you may encounter bugs, especially in modpacks with other mods. If you run into a problem, include your `latest.log` and mod list when you file a report in [GitHub Issues](https://github.com/harzer228/mcbridge-forge/issues).
+This is an early release, so you may encounter bugs, especially in modpacks with other mods.
+
+If a Fabric add-on fails to start with the bridge, [open a GitHub issue](https://github.com/harzer228/mcbridge-forge/issues/new). Include the add-on name and version, what happens at startup, your `latest.log`, and your mod list. Reports for unlisted add-ons are welcome too.
 
 A **NeoForge** version of the bridge is planned. There's no release date yet.
 
