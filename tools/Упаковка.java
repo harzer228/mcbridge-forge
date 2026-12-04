@@ -19,7 +19,7 @@ import java.util.jar.Manifest;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
-/** Упаковка службы Forge в отдельный модуль без конфликта ASM и Gson с ранним загрузчиком. */
+/** Упаковка ранней службы в отдельный модуль без конфликтов ASM и Gson. */
 public final class Упаковка {
     private static final Remapper БИБЛИОТЕКИ = new Remapper(Opcodes.ASM9) {
         @Override
@@ -33,11 +33,17 @@ public final class Упаковка {
     };
 
     public static void main(String[] args) throws IOException {
+        String модуль = "ru.mcbridge.forge";
+        int первыйИсточник = 3;
+        if (args.length > первыйИсточник && args[первыйИсточник].startsWith("--module=")) {
+            модуль = args[первыйИсточник].substring("--module=".length());
+            первыйИсточник++;
+        }
         Path выход = Path.of(args[0]);
         Files.createDirectories(выход.getParent());
         var манифест = new Manifest();
         манифест.getMainAttributes().put(Attributes.Name.MANIFEST_VERSION, "1.0");
-        манифест.getMainAttributes().putValue("Automatic-Module-Name", "ru.mcbridge.forge");
+        манифест.getMainAttributes().putValue("Automatic-Module-Name", модуль);
         try (var jar = new JarOutputStream(Files.newOutputStream(выход))) {
             Set<String> записи = new HashSet<>();
             var данныеМанифеста = new ByteArrayOutputStream();
@@ -45,7 +51,7 @@ public final class Упаковка {
             добавить(jar, записи, "META-INF/MANIFEST.MF", данныеМанифеста.toByteArray());
             добавить(jar, записи, "mcbridge/mappings.tiny", Files.readAllBytes(Path.of(args[1])));
             добавить(jar, записи, "mcbridge/mcbridge-runtime.jar", Files.readAllBytes(Path.of(args[2])));
-            for (int i = 3; i < args.length; i++) {
+            for (int i = первыйИсточник; i < args.length; i++) {
                 Path источник = Path.of(args[i]);
                 if (Files.isDirectory(источник)) {
                     try (var файлы = Files.walk(источник)) {
