@@ -1,13 +1,15 @@
-# Minecraft Loader Bridge for Forge and NeoForge
+# McFriend Addon Bridge
 
 [Русский](README.md)
 
 The bridge runs Fabric add-ons for Borya on **Minecraft 1.21.1 and Java 21**. Choose the build and the Borya port (`mcfriend` 1.0.0) for your mod loader.
 
-| Mod loader | Build instructions | Release |
-|---|---|---|
-| Forge **52.1.20** | [Build for Forge](#build-for-forge) | [Forge 0.2.0](https://github.com/harzer228/mcbridge-forge/releases/tag/v0.2.0) |
-| NeoForge **21.1.209** | [Build for NeoForge](#build-for-neoforge) | [NeoForge 0.2.0](https://github.com/harzer228/mcbridge-forge/releases/tag/neoforge-v0.2.0) |
+The [0.2.0 release](https://github.com/harzer228/mcfriend-addon-bridge/releases/tag/mcbridge-v0.2.0) covers both mod loaders.
+
+| Mod loader | Build instructions |
+|---|---|
+| Forge **52.1.20** | [Build for Forge](#build-for-forge) |
+| NeoForge **21.1.209** | [Build for NeoForge](#build-for-neoforge) |
 
 ## Supported add-ons
 
@@ -18,7 +20,7 @@ The bridge runs Fabric add-ons for Borya on **Minecraft 1.21.1 and Java 21**. Ch
 
 Garden and Herd were tested individually and together, in single-player and on a dedicated server, on both loaders.
 
-This repository contains the source code for the Forge and NeoForge integrations and the build tools. Each release provides the compiled conversion core as a separate JAR. The build verifies the core's SHA-256, compiles the published Java sources, and assembles the installable mod JAR on your computer.
+This repository contains the source code for the Forge and NeoForge integrations and the build tools. The release includes the compiled cores for both targets. The build downloads the core for your loader, verifies its SHA-256, compiles the published Java sources, and assembles the installable mod JAR on your computer.
 
 ## Build for Forge
 
@@ -50,7 +52,7 @@ Garden and Herd were tested individually and together on NeoForge in single-play
 
 ## Compatibility
 
-This is an early release, so you may encounter bugs, especially in modpacks. If a Fabric add-on fails to start, include the add-on, bridge and loader versions, your `latest.log`, and your mod list. Reports for unlisted add-ons are welcome too. [GitHub Issues](https://github.com/harzer228/mcbridge-forge/issues/new)
+This is an early release, so you may encounter bugs, especially in modpacks. If a Fabric add-on fails to start, include the add-on, bridge and loader versions, your `latest.log`, and your mod list. Reports for unlisted add-ons are welcome too. [GitHub Issues](https://github.com/harzer228/mcfriend-addon-bridge/issues/new)
 
 ## Inspect the JAR before installing
 

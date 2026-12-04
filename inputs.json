@@ -1,6 +1,6 @@
 {
-  "mcbridge-core-neoforge-0.2.0.jar": ["https://github.com/harzer228/mcbridge-forge/releases/download/neoforge-v0.2.0/mcbridge-core-neoforge-0.2.0.jar", "09206e350802e2246802fd993de8acfac78b28a13adbc00dd5d783739ea312fe"],
-  "mcbridge-core-0.2.0.jar": ["https://github.com/harzer228/mcbridge-forge/releases/download/v0.2.0/mcbridge-core-0.2.0.jar", "adeb443198e89b6f5a10b62b205f406251095dcfa0d9f607052b5218f037166e"],
+  "mcbridge-core-neoforge-0.2.0.jar": ["https://github.com/harzer228/mcfriend-addon-bridge/releases/download/mcbridge-v0.2.0/mcbridge-core-neoforge-0.2.0.jar", "09206e350802e2246802fd993de8acfac78b28a13adbc00dd5d783739ea312fe"],
+  "mcbridge-core-0.2.0.jar": ["https://github.com/harzer228/mcfriend-addon-bridge/releases/download/mcbridge-v0.2.0/mcbridge-core-0.2.0.jar", "adeb443198e89b6f5a10b62b205f406251095dcfa0d9f607052b5218f037166e"],
   "asm-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar", "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"],
   "asm-analysis-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar", "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"],
   "asm-commons-9.10.1.jar": ["https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar", "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"],
